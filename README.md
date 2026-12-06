@@ -23,7 +23,7 @@ Each week has its own folder with a dedicated `README.md` explaining:
 
 ## 📍 Current Status
 
-**Current stage:** Beginner (Week 11 of 13 complete, Week 12 in progress)
+**Current stage:** Beginner (Week 12 of 13 complete, Week 13 in progress)
 **Last updated:** 2026-12-06
 
 ---
@@ -43,12 +43,12 @@ Each week has its own folder with a dedicated `README.md` explaining:
 | [09](./week-09-project-3-public-data-explorer/) | **Project 3** | Public Data Explorer | ✅ |
 | [10](./week-10-data-storage-with-sql-sqlite/) | SQL & SQLite | CRUD record manager | ✅ |
 | [11](./week-11-testing-debugging-logging/) | Testing, Debugging & Logging | Test suite (≥8 tests) + bug log | ✅ |
-| 12 | Environments, Packages & Docs | Installable project + docs | 🟡 |
-| 13 | **Project 4** | Small Business Operations Manager | ⭕ |
+| [12](./week-12-environments-packages-docs/) | Environments, Packages & Docs | Installable project + docs | ✅ |
+| 13 | **Project 4** | Small Business Operations Manager | 🟡 |
 
 **Legend:** ⭕ Not started · 🟡 In progress · ✅ Completed
 
-**Progress:** 11 / 13 weeks complete (84.62%)
+**Progress:** 12 / 13 weeks complete (92.31%)
 
 ---
 
