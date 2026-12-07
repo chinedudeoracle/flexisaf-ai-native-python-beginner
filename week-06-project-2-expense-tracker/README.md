@@ -19,5 +19,5 @@ python main.py
 
 - Exception Handling: I used try/except blocks to handle FileNotFoundError (if the CSV doesn't exist yet) and ValueError (if the user types a letter instead of a number for the amount).
 
-**🎥 Demo Recording:** [Link to be added / N/A]
+**🎥 Demo Recording:** [https://www.loom.com/share/048b11fa21c648109829dbfbdfcea336](https://www.loom.com/share/048b11fa21c648109829dbfbdfcea336)
 Live URL: N/A (CLI tool, not deployed)

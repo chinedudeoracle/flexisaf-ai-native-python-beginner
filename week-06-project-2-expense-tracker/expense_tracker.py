@@ -31,7 +31,7 @@ def add_expense():
     expense_string = f"{amount},{category},{description}\n"
     
     # Open the file in Append mode ("a") so we don't overwrite previous data
-    with open("./week-06-project-2-expense-tracker/expenses.csv", "a") as file:
+    with open("expenses.csv", "a") as file:
         file.write(expense_string)
 
     print("Expense added successfully!")
@@ -39,7 +39,7 @@ def add_expense():
 def view_expense():
     try:
         # Attempt to open and read the file
-        with open("./week-06-project-2-expense-tracker/expenses.csv", "r") as file:
+        with open("expenses.csv", "r") as file:
             my_expense = file.readlines()
     except FileNotFoundError:
         # Catch the error if the file doesn't exist yet (e.g., first time running)
