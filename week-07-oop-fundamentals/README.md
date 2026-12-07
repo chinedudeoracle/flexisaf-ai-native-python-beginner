@@ -22,6 +22,6 @@ See `class_diagram.png` in this folder for the visual representation of the clas
 python main.py
 ```
 🎥 Demo
-Recording: [link to be added]
+**Recording:** [https://www.loom.com/share/609dcc4dbc8c4b9eaf759b8186501c50](https://www.loom.com/share/609dcc4dbc8c4b9eaf759b8186501c50)
 
 Live URL: N/A (CLI tool, not deployed)
