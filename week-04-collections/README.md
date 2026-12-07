@@ -23,3 +23,6 @@ Run either script from the terminal:
 ```bash
 python contact_book.py
 python student_scores.py
+```
+## 🎥 Demo Recording: [https://www.loom.com/share/a89b1020b6e7429ab2d179b52e806a0e](https://www.loom.com/share/a89b1020b6e7429ab2d179b52e806a0e)
+Live URL: N/A (CLI tool, not deployed)
