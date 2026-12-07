@@ -23,8 +23,8 @@ Each week has its own folder with a dedicated `README.md` explaining:
 
 ## 📍 Current Status
 
-**Current stage:** Beginner (Week 12 of 13 complete, Week 13 in progress)
-**Last updated:** 2026-12-06
+**Current stage:** Beginner (Week 13 of 13 completed)
+**Last updated:** 2026-12-07
 
 ---
 
@@ -44,11 +44,27 @@ Each week has its own folder with a dedicated `README.md` explaining:
 | [10](./week-10-data-storage-with-sql-sqlite/) | SQL & SQLite | CRUD record manager | ✅ |
 | [11](./week-11-testing-debugging-logging/) | Testing, Debugging & Logging | Test suite (≥8 tests) + bug log | ✅ |
 | [12](./week-12-environments-packages-docs/) | Environments, Packages & Docs | Installable project + docs | ✅ |
-| 13 | **Project 4** | Small Business Operations Manager | 🟡 |
+| [13](./capstone-project/) | Final Capstone Project | Automated Report Card Generator  | ✅ |
 
 **Legend:** ⭕ Not started · 🟡 In progress · ✅ Completed
 
-**Progress:** 12 / 13 weeks complete (92.31%)
+## 🎓 Final Capstone Project
+
+**Project:** Automated Report Card Generator
+
+This project reads student data and scores from CSV files, calculates weighted final grades, and generates formatted text report cards for each student. 
+
+- **Location:** [capstone-project](./capstone-project/)
+- **Technologies:** Python, CSV, Pytest, `os` module
+- **How to Run:**
+  ```bash
+  cd capstone-project
+  python -m src.report_card.main
+  ```
+
+## Demo Video: [https://www.loom.com/share/9afc050a690242b4a9cdae68e5763c0f](https://www.loom.com/share/9afc050a690242b4a9cdae68e5763c0f)
+
+**Progress:** 13 / 13 weeks complete (100%)
 
 ---
 
