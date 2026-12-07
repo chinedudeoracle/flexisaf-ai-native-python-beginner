@@ -17,6 +17,6 @@ Run the main file to see the tests execute:
 python main.py
 ```
 🎥 Demo
-Recording: [link to be added tomorrow]
+Recording: [https://www.loom.com/share/0c4e90353109433ba6fedb8dbb94371c](https://www.loom.com/share/0c4e90353109433ba6fedb8dbb94371c)
 
 Live URL: N/A (CLI tool, not deployed)
