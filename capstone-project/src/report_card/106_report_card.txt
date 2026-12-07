@@ -1,0 +1,16 @@
+
+========================================
+STUDENT REPORT CARD
+========================================
+
+Name: Samuel Kaigama
+ID: 106
+Course: Generative AI and Data Science
+
+----------------------------------------
+
+CA Score: 35
+Exam Score: 35
+Final Grade: F
+
+========================================

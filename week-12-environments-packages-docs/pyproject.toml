@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "flexisaf-student-registry"
+version = "1.0.0"
+authors = [
+  { name="Chinedu Iroanyah", email="iroanyahchinedu@yahoo.com" },
+]
+description = "A CLI-based student registry using SQLite and Python."
+readme = "README.md"
+requires-python = ">=3.9"
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Operating System :: OS Independent",
+]
+
+[project.urls]
+Homepage = "https://github.com/chinedudeoracle/flexisaf-ai-native-python-beginner"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+dependencies = [
+    "pytest>=9.2.0"
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
